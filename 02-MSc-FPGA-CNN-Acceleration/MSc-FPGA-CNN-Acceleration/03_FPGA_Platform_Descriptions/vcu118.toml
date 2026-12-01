@@ -1,0 +1,23 @@
+[device]
+name  = "vcu118"
+part  = "xcvu9p-flga2104-2L-e"
+board = "xilinx.com:vcu118:part0:2.0"
+
+[resources]
+DSP   = 6840
+BRAM  = 4320     # 2,160 BRAM_36K → 4,320 BRAM_18K equivalent
+FF    = 2364000  # ~2,364,480
+LUT   = 1182000  # ~1,182,240
+URAM  = 960
+
+[system]
+board_frequency    = 250      # MHz 
+memory_bandwidth   = 384.0    # Gbps
+reconfiguration_time = 0.08255  # seconds
+port_width         = 512
+
+[ethernet]
+# VCU118 has dual QSFP28 (up to 100G per port); we expose a single 100G logical pipe here,
+# same as u200/u250.toml
+bandwidth = 100.0    # Gbps
+latency   = 0.000005 # seconds

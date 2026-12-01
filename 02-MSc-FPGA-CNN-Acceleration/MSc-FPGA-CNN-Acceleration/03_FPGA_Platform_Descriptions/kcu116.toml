@@ -1,0 +1,21 @@
+[device]
+name  = "kcu116"
+part  = "xcku5p-ffvb676-2-e"
+board = "xilinx.com:kcu116:part0:1.4"
+
+[resources]
+DSP   = 1824
+BRAM  = 960
+FF    = 433920
+LUT   = 216960
+URAM  = 64
+
+[system]
+board_frequency      = 250      # MHz
+memory_bandwidth     = 85.312   # Gbps
+reconfiguration_time = 0.08255
+port_width           = 512
+
+[ethernet]
+bandwidth = 100.0    # Gbps
+latency   = 0.000005

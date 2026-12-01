@@ -1,0 +1,17 @@
+[device]
+name  = "arty_z7_20"
+#family = "zynq-7000"
+part  = "xc7z020clg400-1"
+board = "digilentinc.com:arty-z7-20:part0:1.1"
+
+[resources]
+DSP   = 220
+BRAM  = 280        # 140 × 36Kb blocks -> 280 × 18Kb units
+FF    = 106400
+LUT   = 53200
+
+[system]
+board_frequency     = 200      # MHz target PL clock
+memory_bandwidth    = 16.8     # Gbps
+reconfiguration_time = 0.08255 # seconds (keep same as other boards)
+port_width          = 128      # AXI data width, like zedboard

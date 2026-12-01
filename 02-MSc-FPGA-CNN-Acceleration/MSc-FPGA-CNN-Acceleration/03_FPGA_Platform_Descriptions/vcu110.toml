@@ -1,0 +1,17 @@
+[device]
+name  = "vcu110"
+#family = ""
+part  = "xcvu190-flgc2104-2-e"
+board = "xilinx.com:vcu110:part0:1.4"
+
+[resources]
+DSP  = 1800
+BRAM = 3780
+FF   = 2148480
+LUT  = 1074240
+
+[system]
+board_frequency     = 200    # in MHz
+memory_bandwidth    = 960.0  # in Gbps (≈120 GB/s HMC, 4 links @ 15 Gbps)
+reconfiguration_time = 0.08255 # in seconds
+port_width          = 256

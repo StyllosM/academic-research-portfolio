@@ -1,0 +1,17 @@
+[device]
+name  = "vcu108"
+#family = ""
+part  = "xcvu095-ffva2104-2-e"
+board = "xilinx.com:vcu108:part0:1.6"
+
+[resources]
+DSP   = 768
+BRAM  = 1728
+FF    = 1075200
+LUT   = 537600
+
+[system]
+board_frequency     = 200      # in MHz
+memory_bandwidth    = 136.512  # in Gbps (64-bit DDR4-2133, approx)
+reconfiguration_time = 0.08255 # in seconds
+port_width          = 512

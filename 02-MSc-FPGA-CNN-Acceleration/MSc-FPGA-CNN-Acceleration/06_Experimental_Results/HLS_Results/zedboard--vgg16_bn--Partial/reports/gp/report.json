@@ -1,0 +1,1396 @@
+{
+  "name": "from_onnx",
+  "date_created": "2025-11-26 12:32:57.745344",
+  "platform": {
+    "part": "xc7z020clg484-1",
+    "board": "xilinx.com:zc702:part0:1.4",
+    "resources": {
+      "DSP": 220,
+      "BRAM": 280,
+      "FF": 106400,
+      "LUT": 53200
+    },
+    "board_freq": 200,
+    "mem_bw": 34.112,
+    "reconf_time": 0.08255,
+    "port_width": 64
+  },
+  "total_operations (OPs)": 339054346.0,
+  "total_operations (MACs)": 169527173.0,
+  "network": {
+    "multi_fpga": false,
+    "performance": {
+      "latency (s)": 2.769034815,
+      "throughput (FPS)": 0.3611366655929893,
+      "performance (OP/s)": 122444955.96925169,
+      "performance (MAC/s)": 61222477.984625846,
+      "cycles": 223606963,
+      "delays between partitions (s)": 0.08255
+    },
+    "num_partitions": 20,
+    "avg_resource_usage": {
+      "LUT": 8000.8,
+      "FF": 5302.95,
+      "BRAM": 156.55,
+      "DSP": 32.2
+    },
+    "avg_resource_usage_percentage": {
+      "LUT": 15.039097744360902,
+      "FF": 4.983975563909774,
+      "BRAM": 55.91071428571429,
+      "DSP": 14.636363636363638
+    },
+    "sum_resource_usage": {
+      "LUT": 160016,
+      "FF": 106059,
+      "BRAM": 3131,
+      "DSP": 644
+    }
+  },
+  "partitions": {
+    "0": {
+      "partition_index": 0,
+      "batch_size": 1,
+      "num_layers": 2,
+      "latency": 8.648e-05,
+      "cycles": 17296,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": "Conv_0",
+      "resource_usage": {
+        "LUT": 14316,
+        "FF": 11540,
+        "BRAM": 80,
+        "DSP": 144
+      },
+      "resource_usage_percentage": {
+        "LUT": 26.909774436090228,
+        "FF": 10.845864661654135,
+        "BRAM": 28.57142857142857,
+        "DSP": 65.45454545454545
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.6,
+        "out (Gbps)": 12.8,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Conv_0": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 12288,
+          "cycle": 12288,
+          "resource_usage": {
+            "LUT": 8204,
+            "FF": 9933,
+            "BRAM": 80,
+            "DSP": 144,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 15.421052631578947,
+            "FF": 9.335526315789473,
+            "BRAM": 28.57142857142857,
+            "DSP": 65.45454545454545
+          }
+        },
+        "squeeze_Conv_0": {
+          "type": "LAYER_TYPE.Squeeze",
+          "interval": 16384,
+          "cycle": 16384,
+          "resource_usage": {
+            "LUT": 6112,
+            "FF": 1607,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 11.488721804511279,
+            "FF": 1.5103383458646618,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "1": {
+      "partition_index": 1,
+      "batch_size": 1,
+      "num_layers": 1,
+      "latency": 0.000163845,
+      "cycles": 32769,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": null,
+      "resource_usage": {
+        "LUT": 32,
+        "FF": 70,
+        "BRAM": 0,
+        "DSP": 0
+      },
+      "resource_usage_percentage": {
+        "LUT": 0.06015037593984962,
+        "FF": 0.06578947368421052,
+        "BRAM": 0.0,
+        "DSP": 0.0
+      },
+      "bandwidth": {
+        "in (Gbps)": 6.4,
+        "out (Gbps)": 6.4,
+        "weight (Gbps)": 0
+      },
+      "layers": {
+        "Relu_1": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 32768,
+          "cycle": 32768,
+          "resource_usage": {
+            "LUT": 32,
+            "FF": 70,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.06015037593984962,
+            "FF": 0.06578947368421052,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "2": {
+      "partition_index": 2,
+      "batch_size": 1,
+      "num_layers": 2,
+      "latency": 0.00140714,
+      "cycles": 281428,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": "Conv_2",
+      "resource_usage": {
+        "LUT": 14307,
+        "FF": 11624,
+        "BRAM": 87,
+        "DSP": 144
+      },
+      "resource_usage_percentage": {
+        "LUT": 26.89285714285714,
+        "FF": 10.924812030075188,
+        "BRAM": 31.071428571428573,
+        "DSP": 65.45454545454545
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.8,
+        "out (Gbps)": 0.8,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Conv_2": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 262144,
+          "cycle": 262144,
+          "resource_usage": {
+            "LUT": 8195,
+            "FF": 10017,
+            "BRAM": 87,
+            "DSP": 144,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 15.404135338345865,
+            "FF": 9.414473684210527,
+            "BRAM": 31.071428571428573,
+            "DSP": 65.45454545454545
+          }
+        },
+        "squeeze_Conv_2": {
+          "type": "LAYER_TYPE.Squeeze",
+          "interval": 16384,
+          "cycle": 16384,
+          "resource_usage": {
+            "LUT": 6112,
+            "FF": 1607,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 11.488721804511279,
+            "FF": 1.5103383458646618,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "3": {
+      "partition_index": 3,
+      "batch_size": 1,
+      "num_layers": 1,
+      "latency": 0.000163845,
+      "cycles": 32769,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": null,
+      "resource_usage": {
+        "LUT": 32,
+        "FF": 70,
+        "BRAM": 0,
+        "DSP": 0
+      },
+      "resource_usage_percentage": {
+        "LUT": 0.06015037593984962,
+        "FF": 0.06578947368421052,
+        "BRAM": 0.0,
+        "DSP": 0.0
+      },
+      "bandwidth": {
+        "in (Gbps)": 6.4,
+        "out (Gbps)": 6.4,
+        "weight (Gbps)": 0
+      },
+      "layers": {
+        "Relu_3": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 32768,
+          "cycle": 32768,
+          "resource_usage": {
+            "LUT": 32,
+            "FF": 70,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.06015037593984962,
+            "FF": 0.06578947368421052,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "4": {
+      "partition_index": 4,
+      "batch_size": 1,
+      "num_layers": 3,
+      "latency": 8.421e-05,
+      "cycles": 16842,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": null,
+      "resource_usage": {
+        "LUT": 29037,
+        "FF": 16031,
+        "BRAM": 15,
+        "DSP": 0
+      },
+      "resource_usage_percentage": {
+        "LUT": 54.58082706766917,
+        "FF": 15.06672932330827,
+        "BRAM": 5.357142857142857,
+        "DSP": 0.0
+      },
+      "bandwidth": {
+        "in (Gbps)": 12.8,
+        "out (Gbps)": 3.2,
+        "weight (Gbps)": 0
+      },
+      "layers": {
+        "MaxPool_4_squeeze": {
+          "type": "LAYER_TYPE.Squeeze",
+          "interval": 16384,
+          "cycle": 16384,
+          "resource_usage": {
+            "LUT": 6893,
+            "FF": 3377,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 12.956766917293233,
+            "FF": 3.173872180451128,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "MaxPool_4": {
+          "type": "LAYER_TYPE.Pooling",
+          "interval": 2048,
+          "cycle": 2048,
+          "resource_usage": {
+            "LUT": 10130,
+            "FF": 10770,
+            "BRAM": 15,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 19.04135338345865,
+            "FF": 10.12218045112782,
+            "BRAM": 5.357142857142857,
+            "DSP": 0.0
+          }
+        },
+        "squeeze_MaxPool_4": {
+          "type": "LAYER_TYPE.Squeeze",
+          "interval": 4096,
+          "cycle": 4096,
+          "resource_usage": {
+            "LUT": 12014,
+            "FF": 1884,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 22.582706766917294,
+            "FF": 1.7706766917293233,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "5": {
+      "partition_index": 5,
+      "batch_size": 1,
+      "num_layers": 2,
+      "latency": 0.00077428,
+      "cycles": 154856,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": "Conv_5",
+      "resource_usage": {
+        "LUT": 14345,
+        "FF": 11625,
+        "BRAM": 85,
+        "DSP": 144
+      },
+      "resource_usage_percentage": {
+        "LUT": 26.96428571428571,
+        "FF": 10.925751879699249,
+        "BRAM": 30.357142857142854,
+        "DSP": 65.45454545454545
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.4,
+        "out (Gbps)": 0.8,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Conv_5": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 131072,
+          "cycle": 131072,
+          "resource_usage": {
+            "LUT": 8233,
+            "FF": 10018,
+            "BRAM": 85,
+            "DSP": 144,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 15.475563909774436,
+            "FF": 9.415413533834586,
+            "BRAM": 30.357142857142854,
+            "DSP": 65.45454545454545
+          }
+        },
+        "squeeze_Conv_5": {
+          "type": "LAYER_TYPE.Squeeze",
+          "interval": 8192,
+          "cycle": 8192,
+          "resource_usage": {
+            "LUT": 6112,
+            "FF": 1607,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 11.488721804511279,
+            "FF": 1.5103383458646618,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "6": {
+      "partition_index": 6,
+      "batch_size": 1,
+      "num_layers": 5,
+      "latency": 0.08014784,
+      "cycles": 16029568,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": "Conv_10",
+      "resource_usage": {
+        "LUT": 2931,
+        "FF": 3413,
+        "BRAM": 404,
+        "DSP": 18
+      },
+      "resource_usage_percentage": {
+        "LUT": 5.5093984962406015,
+        "FF": 3.207706766917293,
+        "BRAM": 144.28571428571428,
+        "DSP": 8.181818181818182
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.025,
+        "out (Gbps)": 0.0125,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Relu_6": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 32768,
+          "cycle": 32768,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "Conv_7": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 4194304,
+          "cycle": 4194304,
+          "resource_usage": {
+            "LUT": 1186,
+            "FF": 1391,
+            "BRAM": 137,
+            "DSP": 9,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 2.229323308270677,
+            "FF": 1.3073308270676691,
+            "BRAM": 48.92857142857142,
+            "DSP": 4.090909090909091
+          }
+        },
+        "Relu_8": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 32768,
+          "cycle": 32768,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "MaxPool_9": {
+          "type": "LAYER_TYPE.Pooling",
+          "interval": 32768,
+          "cycle": 32768,
+          "resource_usage": {
+            "LUT": 349,
+            "FF": 524,
+            "BRAM": 4,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.6560150375939849,
+            "FF": 0.4924812030075188,
+            "BRAM": 1.4285714285714286,
+            "DSP": 0.0
+          }
+        },
+        "Conv_10": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 2097152,
+          "cycle": 2097152,
+          "resource_usage": {
+            "LUT": 1364,
+            "FF": 1428,
+            "BRAM": 263,
+            "DSP": 9,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 2.56390977443609,
+            "FF": 1.342105263157895,
+            "BRAM": 93.92857142857143,
+            "DSP": 4.090909090909091
+          }
+        }
+      }
+    },
+    "7": {
+      "partition_index": 7,
+      "batch_size": 1,
+      "num_layers": 3,
+      "latency": 0.07161344,
+      "cycles": 14322688,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 2,
+      "weights_reloading_layer": "Conv_12",
+      "resource_usage": {
+        "LUT": 1218,
+        "FF": 1483,
+        "BRAM": 265,
+        "DSP": 9
+      },
+      "resource_usage_percentage": {
+        "LUT": 2.289473684210526,
+        "FF": 1.393796992481203,
+        "BRAM": 94.64285714285714,
+        "DSP": 4.090909090909091
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.025,
+        "out (Gbps)": 0.0125,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Relu_11": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 16384,
+          "cycle": 16384,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "Conv_12": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 2097152,
+          "cycle": 2097152,
+          "resource_usage": {
+            "LUT": 1186,
+            "FF": 1413,
+            "BRAM": 265,
+            "DSP": 9,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 2.229323308270677,
+            "FF": 1.3280075187969924,
+            "BRAM": 94.64285714285714,
+            "DSP": 4.090909090909091
+          }
+        },
+        "Relu_13": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 8192,
+          "cycle": 8192,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "8": {
+      "partition_index": 8,
+      "batch_size": 1,
+      "num_layers": 1,
+      "latency": 0.07160704,
+      "cycles": 14321408,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 2,
+      "weights_reloading_layer": "Conv_14",
+      "resource_usage": {
+        "LUT": 1186,
+        "FF": 1413,
+        "BRAM": 265,
+        "DSP": 9
+      },
+      "resource_usage_percentage": {
+        "LUT": 2.229323308270677,
+        "FF": 1.3280075187969924,
+        "BRAM": 94.64285714285714,
+        "DSP": 4.090909090909091
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.025,
+        "out (Gbps)": 0.0125,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Conv_14": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 2097152,
+          "cycle": 2097152,
+          "resource_usage": {
+            "LUT": 1186,
+            "FF": 1413,
+            "BRAM": 265,
+            "DSP": 9,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 2.229323308270677,
+            "FF": 1.3280075187969924,
+            "BRAM": 94.64285714285714,
+            "DSP": 4.090909090909091
+          }
+        }
+      }
+    },
+    "9": {
+      "partition_index": 9,
+      "batch_size": 1,
+      "num_layers": 3,
+      "latency": 0.10805312,
+      "cycles": 21610624,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 4,
+      "weights_reloading_layer": "Conv_17",
+      "resource_usage": {
+        "LUT": 1551,
+        "FF": 1993,
+        "BRAM": 267,
+        "DSP": 9
+      },
+      "resource_usage_percentage": {
+        "LUT": 2.915413533834587,
+        "FF": 1.8731203007518797,
+        "BRAM": 95.35714285714286,
+        "DSP": 4.090909090909091
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.1,
+        "out (Gbps)": 0.0125,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Relu_15": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 16384,
+          "cycle": 16384,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "MaxPool_16": {
+          "type": "LAYER_TYPE.Pooling",
+          "interval": 16384,
+          "cycle": 16384,
+          "resource_usage": {
+            "LUT": 349,
+            "FF": 545,
+            "BRAM": 4,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.6560150375939849,
+            "FF": 0.512218045112782,
+            "BRAM": 1.4285714285714286,
+            "DSP": 0.0
+          }
+        },
+        "Conv_17": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 524288,
+          "cycle": 524288,
+          "resource_usage": {
+            "LUT": 1186,
+            "FF": 1413,
+            "BRAM": 263,
+            "DSP": 9,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 2.229323308270677,
+            "FF": 1.3280075187969924,
+            "BRAM": 93.92857142857143,
+            "DSP": 4.090909090909091
+          }
+        }
+      }
+    },
+    "10": {
+      "partition_index": 10,
+      "batch_size": 1,
+      "num_layers": 3,
+      "latency": 0.13372928,
+      "cycles": 26745856,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 8,
+      "weights_reloading_layer": "Conv_19",
+      "resource_usage": {
+        "LUT": 1128,
+        "FF": 1486,
+        "BRAM": 266,
+        "DSP": 9
+      },
+      "resource_usage_percentage": {
+        "LUT": 2.1203007518796992,
+        "FF": 1.3966165413533835,
+        "BRAM": 95.0,
+        "DSP": 4.090909090909091
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.05,
+        "out (Gbps)": 0.00625,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Relu_18": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 8192,
+          "cycle": 8192,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "Conv_19": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 524288,
+          "cycle": 524288,
+          "resource_usage": {
+            "LUT": 1096,
+            "FF": 1416,
+            "BRAM": 266,
+            "DSP": 9,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 2.0601503759398496,
+            "FF": 1.330827067669173,
+            "BRAM": 95.0,
+            "DSP": 4.090909090909091
+          }
+        },
+        "Relu_20": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 1024,
+          "cycle": 1024,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "11": {
+      "partition_index": 11,
+      "batch_size": 1,
+      "num_layers": 1,
+      "latency": 0.13356288,
+      "cycles": 26712576,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 8,
+      "weights_reloading_layer": "Conv_21",
+      "resource_usage": {
+        "LUT": 1096,
+        "FF": 1416,
+        "BRAM": 266,
+        "DSP": 9
+      },
+      "resource_usage_percentage": {
+        "LUT": 2.0601503759398496,
+        "FF": 1.330827067669173,
+        "BRAM": 95.0,
+        "DSP": 4.090909090909091
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.05,
+        "out (Gbps)": 0.00625,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Conv_21": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 524288,
+          "cycle": 524288,
+          "resource_usage": {
+            "LUT": 1096,
+            "FF": 1416,
+            "BRAM": 266,
+            "DSP": 9,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 2.0601503759398496,
+            "FF": 1.330827067669173,
+            "BRAM": 95.0,
+            "DSP": 4.090909090909091
+          }
+        }
+      }
+    },
+    "12": {
+      "partition_index": 12,
+      "batch_size": 1,
+      "num_layers": 4,
+      "latency": 0.17430208,
+      "cycles": 34860416,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 16,
+      "weights_reloading_layer": "Conv_24",
+      "resource_usage": {
+        "LUT": 4708,
+        "FF": 3152,
+        "BRAM": 204,
+        "DSP": 3
+      },
+      "resource_usage_percentage": {
+        "LUT": 8.849624060150376,
+        "FF": 2.962406015037594,
+        "BRAM": 72.85714285714285,
+        "DSP": 1.3636363636363635
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.1333333333333333,
+        "out (Gbps)": 0.002083333333333333,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Relu_22": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 8192,
+          "cycle": 8192,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "MaxPool_23": {
+          "type": "LAYER_TYPE.Pooling",
+          "interval": 8192,
+          "cycle": 8192,
+          "resource_usage": {
+            "LUT": 349,
+            "FF": 566,
+            "BRAM": 4,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.6560150375939849,
+            "FF": 0.5319548872180452,
+            "BRAM": 1.4285714285714286,
+            "DSP": 0.0
+          }
+        },
+        "Conv_24": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 196608,
+          "cycle": 196608,
+          "resource_usage": {
+            "LUT": 4327,
+            "FF": 2516,
+            "BRAM": 200,
+            "DSP": 3,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 8.13345864661654,
+            "FF": 2.3646616541353382,
+            "BRAM": 71.42857142857143,
+            "DSP": 1.3636363636363635
+          }
+        },
+        "Relu_25": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 128,
+          "cycle": 128,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "13": {
+      "partition_index": 13,
+      "batch_size": 1,
+      "num_layers": 1,
+      "latency": 0.16585472,
+      "cycles": 33170944,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 16,
+      "weights_reloading_layer": "Conv_26",
+      "resource_usage": {
+        "LUT": 4327,
+        "FF": 2516,
+        "BRAM": 200,
+        "DSP": 3
+      },
+      "resource_usage_percentage": {
+        "LUT": 8.13345864661654,
+        "FF": 2.3646616541353382,
+        "BRAM": 71.42857142857143,
+        "DSP": 1.3636363636363635
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.033333333333333326,
+        "out (Gbps)": 0.002083333333333333,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Conv_26": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 196608,
+          "cycle": 196608,
+          "resource_usage": {
+            "LUT": 4327,
+            "FF": 2516,
+            "BRAM": 200,
+            "DSP": 3,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 8.13345864661654,
+            "FF": 2.3646616541353382,
+            "BRAM": 71.42857142857143,
+            "DSP": 1.3636363636363635
+          }
+        }
+      }
+    },
+    "14": {
+      "partition_index": 14,
+      "batch_size": 1,
+      "num_layers": 4,
+      "latency": 0.17570304,
+      "cycles": 35140608,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 16,
+      "weights_reloading_layer": "Conv_28",
+      "resource_usage": {
+        "LUT": 5219,
+        "FF": 3201,
+        "BRAM": 200,
+        "DSP": 5
+      },
+      "resource_usage_percentage": {
+        "LUT": 9.81015037593985,
+        "FF": 3.0084586466165417,
+        "BRAM": 71.42857142857143,
+        "DSP": 2.272727272727273
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.033333333333333326,
+        "out (Gbps)": 0.0005208333333333332,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Relu_27": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 2048,
+          "cycle": 2048,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "Conv_28": {
+          "type": "LAYER_TYPE.Convolution",
+          "interval": 196608,
+          "cycle": 196608,
+          "resource_usage": {
+            "LUT": 4327,
+            "FF": 2516,
+            "BRAM": 200,
+            "DSP": 3,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 8.13345864661654,
+            "FF": 2.3646616541353382,
+            "BRAM": 71.42857142857143,
+            "DSP": 1.3636363636363635
+          }
+        },
+        "Relu_29": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 128,
+          "cycle": 128,
+          "resource_usage": {
+            "LUT": 16,
+            "FF": 35,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.03007518796992481,
+            "FF": 0.03289473684210526,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        },
+        "GlobalMaxPool_30": {
+          "type": "LAYER_TYPE.GlobalPooling",
+          "interval": 32,
+          "cycle": 32,
+          "resource_usage": {
+            "LUT": 860,
+            "FF": 615,
+            "BRAM": 0,
+            "DSP": 2
+          },
+          "resource_usage_percentage": {
+            "LUT": 1.6165413533834587,
+            "FF": 0.5780075187969925,
+            "BRAM": 0.0,
+            "DSP": 0.9090909090909091
+          }
+        }
+      }
+    },
+    "15": {
+      "partition_index": 15,
+      "batch_size": 1,
+      "num_layers": 2,
+      "latency": 0.00035224,
+      "cycles": 70448,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": "Gemm_32",
+      "resource_usage": {
+        "LUT": 29597,
+        "FF": 15645,
+        "BRAM": 261,
+        "DSP": 64
+      },
+      "resource_usage_percentage": {
+        "LUT": 55.63345864661654,
+        "FF": 14.703947368421053,
+        "BRAM": 93.21428571428572,
+        "DSP": 29.09090909090909
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.4,
+        "out (Gbps)": 0.4,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Gemm_32": {
+          "type": "LAYER_TYPE.InnerProduct",
+          "interval": 4096,
+          "cycle": 4096,
+          "resource_usage": {
+            "LUT": 17583,
+            "FF": 13761,
+            "BRAM": 261,
+            "DSP": 64,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 33.05075187969925,
+            "FF": 12.93327067669173,
+            "BRAM": 93.21428571428572,
+            "DSP": 29.09090909090909
+          }
+        },
+        "squeeze_Gemm_32": {
+          "type": "LAYER_TYPE.Squeeze",
+          "interval": 128,
+          "cycle": 128,
+          "resource_usage": {
+            "LUT": 12014,
+            "FF": 1884,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 22.582706766917294,
+            "FF": 1.7706766917293233,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "16": {
+      "partition_index": 16,
+      "batch_size": 1,
+      "num_layers": 1,
+      "latency": 1.285e-06,
+      "cycles": 257,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": null,
+      "resource_usage": {
+        "LUT": 32,
+        "FF": 70,
+        "BRAM": 0,
+        "DSP": 0
+      },
+      "resource_usage_percentage": {
+        "LUT": 0.06015037593984962,
+        "FF": 0.06578947368421052,
+        "BRAM": 0.0,
+        "DSP": 0.0
+      },
+      "bandwidth": {
+        "in (Gbps)": 6.4,
+        "out (Gbps)": 6.4,
+        "weight (Gbps)": 0
+      },
+      "layers": {
+        "Relu_33": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 256,
+          "cycle": 256,
+          "resource_usage": {
+            "LUT": 32,
+            "FF": 70,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.06015037593984962,
+            "FF": 0.06578947368421052,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "17": {
+      "partition_index": 17,
+      "batch_size": 1,
+      "num_layers": 2,
+      "latency": 0.00035224,
+      "cycles": 70448,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": "Gemm_34",
+      "resource_usage": {
+        "LUT": 29597,
+        "FF": 15645,
+        "BRAM": 261,
+        "DSP": 64
+      },
+      "resource_usage_percentage": {
+        "LUT": 55.63345864661654,
+        "FF": 14.703947368421053,
+        "BRAM": 93.21428571428572,
+        "DSP": 29.09090909090909
+      },
+      "bandwidth": {
+        "in (Gbps)": 0.4,
+        "out (Gbps)": 0.4,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Gemm_34": {
+          "type": "LAYER_TYPE.InnerProduct",
+          "interval": 4096,
+          "cycle": 4096,
+          "resource_usage": {
+            "LUT": 17583,
+            "FF": 13761,
+            "BRAM": 261,
+            "DSP": 64,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 33.05075187969925,
+            "FF": 12.93327067669173,
+            "BRAM": 93.21428571428572,
+            "DSP": 29.09090909090909
+          }
+        },
+        "squeeze_Gemm_34": {
+          "type": "LAYER_TYPE.Squeeze",
+          "interval": 128,
+          "cycle": 128,
+          "resource_usage": {
+            "LUT": 12014,
+            "FF": 1884,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 22.582706766917294,
+            "FF": 1.7706766917293233,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "18": {
+      "partition_index": 18,
+      "batch_size": 1,
+      "num_layers": 1,
+      "latency": 1.285e-06,
+      "cycles": 257,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": null,
+      "resource_usage": {
+        "LUT": 32,
+        "FF": 70,
+        "BRAM": 0,
+        "DSP": 0
+      },
+      "resource_usage_percentage": {
+        "LUT": 0.06015037593984962,
+        "FF": 0.06578947368421052,
+        "BRAM": 0.0,
+        "DSP": 0.0
+      },
+      "bandwidth": {
+        "in (Gbps)": 6.4,
+        "out (Gbps)": 6.4,
+        "weight (Gbps)": 0
+      },
+      "layers": {
+        "Relu_35": {
+          "type": "LAYER_TYPE.ReLU",
+          "interval": 256,
+          "cycle": 256,
+          "resource_usage": {
+            "LUT": 32,
+            "FF": 70,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 0.06015037593984962,
+            "FF": 0.06578947368421052,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    },
+    "19": {
+      "partition_index": 19,
+      "batch_size": 1,
+      "num_layers": 2,
+      "latency": 7.4525e-05,
+      "cycles": 14905,
+      "slowdown": 1.0,
+      "weights_reloading_factor": 1,
+      "weights_reloading_layer": "Gemm_36",
+      "resource_usage": {
+        "LUT": 5325,
+        "FF": 3596,
+        "BRAM": 5,
+        "DSP": 10
+      },
+      "resource_usage_percentage": {
+        "LUT": 10.009398496240602,
+        "FF": 3.3796992481203008,
+        "BRAM": 1.7857142857142856,
+        "DSP": 4.545454545454546
+      },
+      "bandwidth": {
+        "in (Gbps)": 3.2,
+        "out (Gbps)": 0.0625,
+        "weight (Gbps)": 0.0
+      },
+      "layers": {
+        "Gemm_36": {
+          "type": "LAYER_TYPE.InnerProduct",
+          "interval": 512,
+          "cycle": 512,
+          "resource_usage": {
+            "LUT": 2710,
+            "FF": 2207,
+            "BRAM": 5,
+            "DSP": 10,
+            "BW(weight)": 0.0
+          },
+          "resource_usage_percentage": {
+            "LUT": 5.093984962406015,
+            "FF": 2.074248120300752,
+            "BRAM": 1.7857142857142856,
+            "DSP": 4.545454545454546
+          }
+        },
+        "squeeze_Gemm_36": {
+          "type": "LAYER_TYPE.Squeeze",
+          "interval": 5,
+          "cycle": 5,
+          "resource_usage": {
+            "LUT": 2615,
+            "FF": 1389,
+            "BRAM": 0,
+            "DSP": 0
+          },
+          "resource_usage_percentage": {
+            "LUT": 4.915413533834586,
+            "FF": 1.3054511278195489,
+            "BRAM": 0.0,
+            "DSP": 0.0
+          }
+        }
+      }
+    }
+  }
+}

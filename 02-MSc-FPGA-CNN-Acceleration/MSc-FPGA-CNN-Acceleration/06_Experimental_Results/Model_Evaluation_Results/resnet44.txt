@@ -1,0 +1,264 @@
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 44
+resolving memory bound partitions
+||  Attemting Partition Merging:    ||  (Part 33, Part 34)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_82', 'Relu_83')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 32, Part 33)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_78', 'Relu_78_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 35, Part 36)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_87', 'Relu_88')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 34, Part 35)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_83', 'Relu_83_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 37, Part 38)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_92', 'Relu_93')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 36, Part 37)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_88', 'Relu_88_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 39, Part 40)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_97', 'Relu_98')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 38, Part 39)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_93', 'Relu_93_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 41, Part 42)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_102', 'Relu_103')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 40, Part 41)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_98', 'Relu_98_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 43, Part 44)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_107', 'Relu_108')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 42, Part 43)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_103', 'Relu_103_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 31, Part 32)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_77', 'Relu_78')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 30, Part 31)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_72', 'Relu_72_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 19, Part 20)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_46', 'Relu_47')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 18, Part 19)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_42', 'Relu_42_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 21, Part 22)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_51', 'Relu_52')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 20, Part 21)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_47', 'Relu_47_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 23, Part 24)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_56', 'Relu_57')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 22, Part 23)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_52', 'Relu_52_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 25, Part 26)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_61', 'Relu_62')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 24, Part 25)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_57', 'Relu_57_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 27, Part 28)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_66', 'Relu_67')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 26, Part 27)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_62', 'Relu_62_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 29, Part 30)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_71', 'Relu_72')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 28, Part 29)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_67', 'Relu_67_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 17, Part 18)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_41', 'Relu_42')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 16, Part 17)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_36', 'Relu_36_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 3, Part 4)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_5', 'Relu_6')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 2, Part 3)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_1', 'Relu_1_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 5, Part 6)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_10', 'Relu_11')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 4, Part 5)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_6', 'Relu_6_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 7, Part 8)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_15', 'Relu_16')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 6, Part 7)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_11', 'Relu_11_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 9, Part 10)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_20', 'Relu_21')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 8, Part 9)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_16', 'Relu_16_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 11, Part 12)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_25', 'Relu_26')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 10, Part 11)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_21', 'Relu_21_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 13, Part 14)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_30', 'Relu_31')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 12, Part 13)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_26', 'Relu_26_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 15, Part 16)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Add_35', 'Relu_36')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 14, Part 15)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_31', 'Relu_31_split')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 1, Part 2)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Conv_0', 'Relu_1')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 43
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 45, Part 46)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('GlobalAveragePool_109', 'Reshape_110')
+ERROR: Exceeds resource usage:
+ERROR: Memory bandwidth exceeded, partition: 44
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 44, Part 45)    ||      ||  Total Partitions:    ||  47    ||
+create edge ('Relu_108', 'GlobalAveragePool_109')
+╔═══════════════════════════════════════════════╦═════════╦══╦═══════════╦═══╦══════════════════════════════╦══════════╦══════════════════════════╦══════════╗
+║ single partition (Part 44) cost (throughput): ║ 24221.9 ║  ║ slowdown: ║ 1 ║ partition optimisation time: ║ 0.68 sec ║ total optimisation time: ║ 0.68 sec ║
+╚═══════════════════════════════════════════════╩═════════╩══╩═══════════╩═══╩══════════════════════════════╩══════════╩══════════════════════════╩══════════╝
+| COST:                 |    | RESOURCES:   |            |           |                |                |            |            |            |            |
+|-----------------------|----|--------------|------------|-----------|----------------|----------------|------------|------------|------------|------------|
+|                       |    | URAM         | BRAM       | DSP       | LUT            | FF             | BW         | BW_IN      | BW_OUT     | BW_WEIGHT  |
+| 0.236120 (throughput) |    | 0.00/240     | 33.17/1200 | 1.04/1920 | 3984.15/242760 | 2139.02/485520 | 3.22/153.6 | 1.68/153.6 | 1.54/153.6 | 0.00/153.6 |
+|                       |    | 0.00 %       | 2.76 %     | 0.05 %    | 1.64 %         | 0.44 %         | 2.10 %     | 1.10 %     | 1.00 %     | 0.00 %     |
+
+||  Outcome:    ||  Merge Accepted    ||
+||  Attemting Partition Merging:    ||  (Part 45, Part 46)    ||      ||  Total Partitions:    ||  46    ||
+create edge ('Reshape_110', 'Gemm_111')
+╔═══════════════════════════════════════════════╦════════╦══╦═══════════╦═══╦══════════════════════════════╦══════════╦══════════════════════════╦══════════╗
+║ single partition (Part 45) cost (throughput): ║ 139276 ║  ║ slowdown: ║ 1 ║ partition optimisation time: ║ 0.95 sec ║ total optimisation time: ║ 1.64 sec ║
+╚═══════════════════════════════════════════════╩════════╩══╩═══════════╩═══╩══════════════════════════════╩══════════╩══════════════════════════╩══════════╝
+| COST:                 |    | RESOURCES:   |            |           |                |                |            |            |            |            |
+|-----------------------|----|--------------|------------|-----------|----------------|----------------|------------|------------|------------|------------|
+|                       |    | URAM         | BRAM       | DSP       | LUT            | FF             | BW         | BW_IN      | BW_OUT     | BW_WEIGHT  |
+| 0.240814 (throughput) |    | 0.00/240     | 34.00/1200 | 1.27/1920 | 5588.22/242760 | 2538.42/485520 | 3.16/153.6 | 1.65/153.6 | 1.51/153.6 | 0.00/153.6 |
+|                       |    | 0.00 %       | 2.83 %     | 0.07 %    | 2.30 %         | 0.52 %         | 2.06 %     | 1.07 %     | 0.99 %     | 0.00 %     |
+
+||  Outcome:    ||  Merge Accepted    ||
+
+
+
+
+
+CRITICAL WARNING: node Reshape_110 is skipped in hardware
+| COST:                 |    | RESOURCES:   |             |             |                  |                 |            |            |            |            |
+|-----------------------|----|--------------|-------------|-------------|------------------|-----------------|------------|------------|------------|------------|
+|                       |    | URAM         | BRAM        | DSP         | LUT              | FF              | BW         | BW_IN      | BW_OUT     | BW_WEIGHT  |
+| 1.638032 (throughput) |    | 0.00/240     | 412.50/1200 | 615.50/1920 | 152457.17/242760 | 98092.33/485520 | 2.23/153.6 | 1.47/153.6 | 0.75/153.6 | 0.00/153.6 |
+|                       |    | 0.00 %       | 34.38 %     | 32.06 %     | 62.80 %          | 20.20 %         | 1.45 %     | 0.96 %     | 0.49 %     | 0.00 %     |
+
+
+Latency:  0.610488725
+Throughput:  1.638031889941948
+
+Resource:  {'LUT': 152457.16666666666, 'FF': 98092.33333333333, 'BRAM': 480.8333333333333, 'DSP': 615.5, 'URAM': 0.0}
