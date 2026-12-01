@@ -1,0 +1,712 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date              : Wed Jul  2 11:49:43 2025
+| Host              : DESKTOP-AKB4GM2 running 64-bit major release  (build 9200)
+| Command           : report_timing_summary -max_paths 10 -report_unconstrained -file cnn_top_timing_summary_routed.rpt -pb cnn_top_timing_summary_routed.pb -rpx cnn_top_timing_summary_routed.rpx -warn_on_violation
+| Design            : cnn_top
+| Device            : xcku040-ffva1156
+| Speed File        : -2  PRODUCTION 1.25 12-04-2018
+| Design State      : Routed
+| Temperature Grade : E
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity          Description                  Violations  
+---------  ----------------  ---------------------------  ----------  
+TIMING-17  Critical Warning  Non-clocked sequential cell  66          
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (66)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (132)
+5. checking no_input_delay (2)
+6. checking no_output_delay (1)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (66)
+-------------------------
+ There are 66 register/latch pins with no clock driven by root clock pin: clk (HIGH)
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (132)
+--------------------------------------------------
+ There are 132 pins that are not constrained for maximum delay. (HIGH)
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (2)
+------------------------------
+ There are 2 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (1)
+-------------------------------
+ There is 1 port with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+        inf        0.000                      0                  133          inf        0.000                      0                  133           NA           NA                      NA                    NA  
+
+
+There are no user specified timing constraints.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay           133 Endpoints
+Min Delay           133 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/col_reg[16]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.925ns  (logic 0.982ns (33.577%)  route 1.943ns (66.423%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.320     2.257    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.137     2.394 r  CONV/col[0]_i_1/O
+                         net (fo=32, routed)          0.531     2.925    CONV/col[0]_i_1_n_0
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[16]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/col_reg[17]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.925ns  (logic 0.982ns (33.577%)  route 1.943ns (66.423%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.320     2.257    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.137     2.394 r  CONV/col[0]_i_1/O
+                         net (fo=32, routed)          0.531     2.925    CONV/col[0]_i_1_n_0
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[17]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/col_reg[18]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.925ns  (logic 0.982ns (33.577%)  route 1.943ns (66.423%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.320     2.257    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.137     2.394 r  CONV/col[0]_i_1/O
+                         net (fo=32, routed)          0.531     2.925    CONV/col[0]_i_1_n_0
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[18]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/col_reg[19]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.925ns  (logic 0.982ns (33.577%)  route 1.943ns (66.423%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.320     2.257    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.137     2.394 r  CONV/col[0]_i_1/O
+                         net (fo=32, routed)          0.531     2.925    CONV/col[0]_i_1_n_0
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[19]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/col_reg[20]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.921ns  (logic 0.982ns (33.623%)  route 1.939ns (66.377%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.320     2.257    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.137     2.394 r  CONV/col[0]_i_1/O
+                         net (fo=32, routed)          0.527     2.921    CONV/col[0]_i_1_n_0
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[20]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/col_reg[21]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.921ns  (logic 0.982ns (33.623%)  route 1.939ns (66.377%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.320     2.257    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.137     2.394 r  CONV/col[0]_i_1/O
+                         net (fo=32, routed)          0.527     2.921    CONV/col[0]_i_1_n_0
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[21]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/col_reg[22]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.921ns  (logic 0.982ns (33.623%)  route 1.939ns (66.377%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.320     2.257    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.137     2.394 r  CONV/col[0]_i_1/O
+                         net (fo=32, routed)          0.527     2.921    CONV/col[0]_i_1_n_0
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[22]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/col_reg[23]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.921ns  (logic 0.982ns (33.623%)  route 1.939ns (66.377%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.320     2.257    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_H6LUT_SLICEM_I4_O)
+                                                      0.137     2.394 r  CONV/col[0]_i_1/O
+                         net (fo=32, routed)          0.527     2.921    CONV/col[0]_i_1_n_0
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[23]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/row_reg[10]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.911ns  (logic 0.978ns (33.601%)  route 1.933ns (66.399%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.316     2.253    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_G6LUT_SLICEM_I4_O)
+                                                      0.133     2.386 r  CONV/row[0]_i_1/O
+                         net (fo=32, routed)          0.525     2.911    CONV/row[0]_i_1_n_0
+    SLICE_X50Y50         FDRE                                         r  CONV/row_reg[10]/CE
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 rst
+                            (input port)
+  Destination:            CONV/row_reg[11]/CE
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        2.911ns  (logic 0.978ns (33.601%)  route 1.933ns (66.399%))
+  Logic Levels:           3  (IBUFCTRL=1 INBUF=1 LUT5=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    AL8                                               0.000     0.000 f  rst (IN)
+                         net (fo=0)                   0.000     0.000    rst_IBUF_inst/I
+    AL8                  INBUF (Prop_INBUF_HRIO_PAD_O)
+                                                      0.802     0.802 f  rst_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.092     0.894    rst_IBUF_inst/OUT
+    AL8                  IBUFCTRL (Prop_IBUFCTRL_HRIO_I_O)
+                                                      0.043     0.937 f  rst_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=4, routed)           1.316     2.253    CONV/rst_IBUF
+    SLICE_X50Y55         LUT5 (Prop_G6LUT_SLICEM_I4_O)
+                                                      0.133     2.386 r  CONV/row[0]_i_1/O
+                         net (fo=32, routed)          0.525     2.911    CONV/row[0]_i_1_n_0
+    SLICE_X50Y50         FDRE                                         r  CONV/row_reg[11]/CE
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 CONV/row_reg[16]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/row_reg[16]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.140ns  (logic 0.081ns (57.857%)  route 0.059ns (42.143%))
+  Logic Levels:           2  (CARRY8=1 FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X50Y51         FDRE                         0.000     0.000 r  CONV/row_reg[16]/C
+    SLICE_X50Y51         FDRE (Prop_AFF_SLICEM_C_Q)
+                                                      0.049     0.049 r  CONV/row_reg[16]/Q
+                         net (fo=2, routed)           0.049     0.098    CONV/row_reg[16]
+    SLICE_X50Y51         CARRY8 (Prop_CARRY8_SLICEM_S[0]_O[0])
+                                                      0.032     0.130 r  CONV/row_reg[16]_i_1/O[0]
+                         net (fo=1, routed)           0.010     0.140    CONV/row_reg[16]_i_1_n_15
+    SLICE_X50Y51         FDRE                                         r  CONV/row_reg[16]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/row_reg[24]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/row_reg[24]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.140ns  (logic 0.081ns (57.857%)  route 0.059ns (42.143%))
+  Logic Levels:           2  (CARRY8=1 FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X50Y52         FDRE                         0.000     0.000 r  CONV/row_reg[24]/C
+    SLICE_X50Y52         FDRE (Prop_AFF_SLICEM_C_Q)
+                                                      0.049     0.049 r  CONV/row_reg[24]/Q
+                         net (fo=2, routed)           0.049     0.098    CONV/row_reg[24]
+    SLICE_X50Y52         CARRY8 (Prop_CARRY8_SLICEM_S[0]_O[0])
+                                                      0.032     0.130 r  CONV/row_reg[24]_i_1/O[0]
+                         net (fo=1, routed)           0.010     0.140    CONV/row_reg[24]_i_1_n_15
+    SLICE_X50Y52         FDRE                                         r  CONV/row_reg[24]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/row_reg[8]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/row_reg[8]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.140ns  (logic 0.081ns (57.857%)  route 0.059ns (42.143%))
+  Logic Levels:           2  (CARRY8=1 FDRE=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X50Y50         FDRE                         0.000     0.000 r  CONV/row_reg[8]/C
+    SLICE_X50Y50         FDRE (Prop_AFF_SLICEM_C_Q)
+                                                      0.049     0.049 r  CONV/row_reg[8]/Q
+                         net (fo=2, routed)           0.049     0.098    CONV/row_reg[8]
+    SLICE_X50Y50         CARRY8 (Prop_CARRY8_SLICEM_S[0]_O[0])
+                                                      0.032     0.130 r  CONV/row_reg[8]_i_1/O[0]
+                         net (fo=1, routed)           0.010     0.140    CONV/row_reg[8]_i_1_n_15
+    SLICE_X50Y50         FDRE                                         r  CONV/row_reg[8]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/row_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/row_reg[0]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.140ns  (logic 0.096ns (68.571%)  route 0.044ns (31.429%))
+  Logic Levels:           3  (CARRY8=1 FDRE=1 LUT1=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X50Y49         FDRE                         0.000     0.000 r  CONV/row_reg[0]/C
+    SLICE_X50Y49         FDRE (Prop_AFF_SLICEM_C_Q)
+                                                      0.049     0.049 f  CONV/row_reg[0]/Q
+                         net (fo=3, routed)           0.033     0.082    CONV/row_reg[0]
+    SLICE_X50Y49         LUT1 (Prop_A6LUT_SLICEM_I0_O)
+                                                      0.015     0.097 r  CONV/row[0]_i_3/O
+                         net (fo=1, routed)           0.001     0.098    CONV/row[0]_i_3_n_0
+    SLICE_X50Y49         CARRY8 (Prop_CARRY8_SLICEM_S[0]_O[0])
+                                                      0.032     0.130 r  CONV/row_reg[0]_i_2/O[0]
+                         net (fo=1, routed)           0.010     0.140    CONV/row_reg[0]_i_2_n_15
+    SLICE_X50Y49         FDRE                                         r  CONV/row_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/col_reg[0]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/col_reg[0]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.142ns  (logic 0.096ns (67.606%)  route 0.046ns (32.394%))
+  Logic Levels:           3  (CARRY8=1 FDRE=1 LUT2=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y52         FDRE                         0.000     0.000 r  CONV/col_reg[0]/C
+    SLICE_X51Y52         FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.049     0.049 f  CONV/col_reg[0]/Q
+                         net (fo=3, routed)           0.035     0.084    CONV/col_reg[0]
+    SLICE_X51Y52         LUT2 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.015     0.099 r  CONV/col[0]_i_10/O
+                         net (fo=1, routed)           0.001     0.100    CONV/col[0]_i_10_n_0
+    SLICE_X51Y52         CARRY8 (Prop_CARRY8_SLICEL_S[0]_O[0])
+                                                      0.032     0.132 r  CONV/col_reg[0]_i_2/O[0]
+                         net (fo=1, routed)           0.010     0.142    CONV/col_reg[0]_i_2_n_15
+    SLICE_X51Y52         FDRE                                         r  CONV/col_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/col_reg[12]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/col_reg[12]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.142ns  (logic 0.096ns (67.606%)  route 0.046ns (32.394%))
+  Logic Levels:           3  (CARRY8=1 FDRE=1 LUT2=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y53         FDRE                         0.000     0.000 r  CONV/col_reg[12]/C
+    SLICE_X51Y53         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.049     0.049 r  CONV/col_reg[12]/Q
+                         net (fo=2, routed)           0.035     0.084    CONV/col_reg[12]
+    SLICE_X51Y53         LUT2 (Prop_E6LUT_SLICEL_I1_O)
+                                                      0.015     0.099 r  CONV/col[8]_i_5/O
+                         net (fo=1, routed)           0.001     0.100    CONV/col[8]_i_5_n_0
+    SLICE_X51Y53         CARRY8 (Prop_CARRY8_SLICEL_S[4]_O[4])
+                                                      0.032     0.132 r  CONV/col_reg[8]_i_1/O[4]
+                         net (fo=1, routed)           0.010     0.142    CONV/col_reg[8]_i_1_n_11
+    SLICE_X51Y53         FDRE                                         r  CONV/col_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/col_reg[16]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/col_reg[16]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.142ns  (logic 0.096ns (67.606%)  route 0.046ns (32.394%))
+  Logic Levels:           3  (CARRY8=1 FDRE=1 LUT2=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y54         FDRE                         0.000     0.000 r  CONV/col_reg[16]/C
+    SLICE_X51Y54         FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.049     0.049 r  CONV/col_reg[16]/Q
+                         net (fo=2, routed)           0.035     0.084    CONV/col_reg[16]
+    SLICE_X51Y54         LUT2 (Prop_A6LUT_SLICEL_I1_O)
+                                                      0.015     0.099 r  CONV/col[16]_i_9/O
+                         net (fo=1, routed)           0.001     0.100    CONV/col[16]_i_9_n_0
+    SLICE_X51Y54         CARRY8 (Prop_CARRY8_SLICEL_S[0]_O[0])
+                                                      0.032     0.132 r  CONV/col_reg[16]_i_1/O[0]
+                         net (fo=1, routed)           0.010     0.142    CONV/col_reg[16]_i_1_n_15
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[16]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/col_reg[20]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/col_reg[20]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.142ns  (logic 0.096ns (67.606%)  route 0.046ns (32.394%))
+  Logic Levels:           3  (CARRY8=1 FDRE=1 LUT2=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y54         FDRE                         0.000     0.000 r  CONV/col_reg[20]/C
+    SLICE_X51Y54         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.049     0.049 r  CONV/col_reg[20]/Q
+                         net (fo=2, routed)           0.035     0.084    CONV/col_reg[20]
+    SLICE_X51Y54         LUT2 (Prop_E6LUT_SLICEL_I1_O)
+                                                      0.015     0.099 r  CONV/col[16]_i_5/O
+                         net (fo=1, routed)           0.001     0.100    CONV/col[16]_i_5_n_0
+    SLICE_X51Y54         CARRY8 (Prop_CARRY8_SLICEL_S[4]_O[4])
+                                                      0.032     0.132 r  CONV/col_reg[16]_i_1/O[4]
+                         net (fo=1, routed)           0.010     0.142    CONV/col_reg[16]_i_1_n_11
+    SLICE_X51Y54         FDRE                                         r  CONV/col_reg[20]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/col_reg[24]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/col_reg[24]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.142ns  (logic 0.096ns (67.606%)  route 0.046ns (32.394%))
+  Logic Levels:           3  (CARRY8=1 FDRE=1 LUT2=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y55         FDRE                         0.000     0.000 r  CONV/col_reg[24]/C
+    SLICE_X51Y55         FDRE (Prop_AFF_SLICEL_C_Q)
+                                                      0.049     0.049 r  CONV/col_reg[24]/Q
+                         net (fo=2, routed)           0.035     0.084    CONV/col_reg[24]
+    SLICE_X51Y55         LUT2 (Prop_A6LUT_SLICEL_I1_O)
+                                                      0.015     0.099 r  CONV/col[24]_i_9/O
+                         net (fo=1, routed)           0.001     0.100    CONV/col[24]_i_9_n_0
+    SLICE_X51Y55         CARRY8 (Prop_CARRY8_SLICEL_S[0]_O[0])
+                                                      0.032     0.132 r  CONV/col_reg[24]_i_1/O[0]
+                         net (fo=1, routed)           0.010     0.142    CONV/col_reg[24]_i_1_n_15
+    SLICE_X51Y55         FDRE                                         r  CONV/col_reg[24]/D
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 CONV/col_reg[28]/C
+                            (rising edge-triggered cell FDRE)
+  Destination:            CONV/col_reg[28]/D
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.142ns  (logic 0.096ns (67.606%)  route 0.046ns (32.394%))
+  Logic Levels:           3  (CARRY8=1 FDRE=1 LUT2=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    SLICE_X51Y55         FDRE                         0.000     0.000 r  CONV/col_reg[28]/C
+    SLICE_X51Y55         FDRE (Prop_EFF_SLICEL_C_Q)
+                                                      0.049     0.049 r  CONV/col_reg[28]/Q
+                         net (fo=2, routed)           0.035     0.084    CONV/col_reg[28]
+    SLICE_X51Y55         LUT2 (Prop_E6LUT_SLICEL_I1_O)
+                                                      0.015     0.099 r  CONV/col[24]_i_5/O
+                         net (fo=1, routed)           0.001     0.100    CONV/col[24]_i_5_n_0
+    SLICE_X51Y55         CARRY8 (Prop_CARRY8_SLICEL_S[4]_O[4])
+                                                      0.032     0.132 r  CONV/col_reg[24]_i_1/O[4]
+                         net (fo=1, routed)           0.010     0.142    CONV/col_reg[24]_i_1_n_11
+    SLICE_X51Y55         FDRE                                         r  CONV/col_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+

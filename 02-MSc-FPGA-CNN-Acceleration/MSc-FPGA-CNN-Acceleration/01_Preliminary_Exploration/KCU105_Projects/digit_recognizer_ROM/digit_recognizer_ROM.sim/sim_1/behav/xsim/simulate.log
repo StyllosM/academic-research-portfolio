@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+Note: Simulation start
+Time: 0 ps  Iteration: 0  Process: /tb_Top_Level/stim_proc  File: C:/Xilinx/Projects/digit_recognizer_ROM/digit_recognizer_ROM.srcs/sim_1/new/tb_Top_Level.vhd
+Note: Starting recognition
+Time: 40 ns  Iteration: 0  Process: /tb_Top_Level/stim_proc  File: C:/Xilinx/Projects/digit_recognizer_ROM/digit_recognizer_ROM.srcs/sim_1/new/tb_Top_Level.vhd
