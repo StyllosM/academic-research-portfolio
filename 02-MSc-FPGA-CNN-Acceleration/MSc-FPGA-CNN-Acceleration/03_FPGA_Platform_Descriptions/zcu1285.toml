@@ -1,0 +1,17 @@
+[device]
+name = "zcu1285"
+part = "xczu39dr-ffvf1760-2L-i"
+board = "xilinx.com:zcu1285:part0:1.0"
+
+[resources]
+DSP   = 4272
+BRAM  = 1080
+FF    = 850560
+LUT   = 425280
+URAM  = 80
+
+[system]
+board_frequency   = 200      # in MHz
+memory_bandwidth  = 136.5    # in Gbps (64-bit DDR3 @ 2133 Mb/s)
+reconfiguration_time = 0.08255 # in seconds
+port_width        = 512

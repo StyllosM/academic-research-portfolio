@@ -1,0 +1,258 @@
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+resolving memory bound partitions
+||  Attemting Partition Merging:    ||  (Part 39, Part 40)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_83', 'Add_83_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 38, Part 39)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_77', 'Conv_77_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 40, Part 41)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_89', 'Conv_90')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 32, Part 33)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_66', 'Add_66_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 31, Part 32)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_60', 'Conv_60_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 33, Part 34)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_72', 'Conv_73')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 24, Part 25)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_43', 'Add_43_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 23, Part 24)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_37', 'Conv_37_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 26, Part 27)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_55', 'Conv_56')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 25, Part 26)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_49', 'Add_49_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 46, Part 47)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_95', 'Relu_96')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 45, Part 46)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_94', 'Conv_95')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 44, Part 45)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_93', 'Conv_94')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 17, Part 18)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_26', 'Add_26_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 16, Part 17)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_20', 'Conv_20_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 18, Part 19)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_32', 'Conv_33')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 11, Part 12)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Add_15', 'Conv_16')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 10, Part 11)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_9', 'Conv_9_split')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 34, Part 35)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_73', 'Relu_74')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 12, Part 13)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_16', 'Relu_17')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 41, Part 42)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_90', 'Relu_91')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 30, Part 31)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_59', 'Conv_60')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 9, Part 10)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_8', 'Conv_9')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 19, Part 20)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_33', 'Relu_34')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 6, Part 7)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_5', 'Relu_6')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 5, Part 6)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_4', 'Conv_5')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 37, Part 38)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_76', 'Conv_77')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 27, Part 28)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_56', 'Relu_57')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 15, Part 16)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_19', 'Conv_20')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 22, Part 23)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_36', 'Conv_37')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 1, Part 2)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_0', 'Relu_1')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 8, Part 9)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_7', 'Relu_8')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 7, Part 8)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_6', 'Conv_7')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 4, Part 5)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_3', 'Conv_4')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 14, Part 15)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_18', 'Relu_19')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 13, Part 14)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_17', 'Conv_18')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 3, Part 4)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_2', 'Relu_3')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 2, Part 3)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_1', 'Conv_2')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 29, Part 30)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_58', 'Relu_59')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 28, Part 29)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_57', 'Conv_58')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 43, Part 44)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_92', 'Relu_93')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 42, Part 43)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_91', 'Conv_92')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 21, Part 22)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_35', 'Relu_36')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 20, Part 21)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_34', 'Conv_35')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 36, Part 37)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Conv_75', 'Relu_76')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 35, Part 36)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_74', 'Conv_75')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 37
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 48, Part 49)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('GlobalAveragePool_97', 'Gemm_99')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+||  Attemting Partition Merging:    ||  (Part 47, Part 48)    ||      ||  Total Partitions:    ||  49    ||
+create edge ('Relu_96', 'GlobalAveragePool_97')
+ERROR: Exceeds resource usage:
+ERROR: BRAM usage exceeded, partition: 38
+||  Outcome:    ||  Merge Rejected    ||
+
+
+
+CRITICAL WARNING: node Flatten_98 is skipped in hardware
+| COST:                 |    | RESOURCES:   |             |              |                  |                  |             |            |            |            |
+|-----------------------|----|--------------|-------------|--------------|------------------|------------------|-------------|------------|------------|------------|
+|                       |    | URAM         | BRAM        | DSP          | LUT              | FF               | BW          | BW_IN      | BW_OUT     | BW_WEIGHT  |
+| 0.034405 (throughput) |    | 0.00/240     | 716.43/1200 | 1252.39/1920 | 365026.71/242760 | 253895.50/485520 | 11.11/153.6 | 7.24/153.6 | 3.87/153.6 | 0.00/153.6 |
+|                       |    | 0.00 %       | 59.70 %     | 65.23 %      | 150.37 %         | 52.29 %          | 7.23 %      | 4.71 %     | 2.52 %     | 0.00 %     |
+
+Latency:  29.07279864
+Throughput:  0.03439641337535849
+
+Resource:  {'LUT': 365026.71428571426, 'FF': 253895.5, 'BRAM': 936.1785714285714, 'DSP': 1252.392857142857, 'URAM': 0.0}
+
