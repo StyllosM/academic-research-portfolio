@@ -24,7 +24,7 @@ Sections 3 and 4 of the report address the framework modifications and FPGA plat
 | [06 Experimental Results](06_Experimental_Results/README.md) | Original analytical logs, compatibility status, physical execution logs and HLS results. |
 | [Environment setup](docs/Environment_Setup.md) | Pinned upstream revisions, dependencies and historical reproduction guidance. |
 
-**Start with sections 02 and 03** to inspect the specific framework modifications and platform descriptions. Sections 04–06 provide supporting evidence. See the section READMEs and [review notes](docs/Review_Before_Publication.md) for reproduction requirements and limitations.
+**Start with sections 02 and 03** to inspect the specific framework modifications and platform descriptions. Sections 04–06 provide supporting evidence. See the section READMEs for reproduction requirements and limitations.
 
 ## Scope and limitations
 
