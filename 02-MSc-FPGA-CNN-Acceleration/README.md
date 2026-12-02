@@ -1,56 +1,62 @@
 # MSc Thesis — Accelerating Deep Neural Networks with FPGAs
 
 **University of Cyprus · MSc in Artificial Intelligence · 2025**  
-**Academic supervisor:** Professor Theocharis Theocharides  
-**Research context:** FPGA deployment and benchmarking of CNNs; related to broader work on adaptive/dynamic inference
+**Academic supervisor:** Professor Theocharis Theocharides
 
 ## Research objective
 
-My thesis investigated how convolutional neural networks (CNNs) could be mapped onto FPGA hardware, with an emphasis on a **repeatable ONNX-to-FPGA workflow**, practical board integration, resource feasibility and performance evaluation.
+My thesis investigated the deployment of convolutional neural networks (CNNs) on FPGA hardware, focusing on a repeatable ONNX-to-FPGA experimental workflow, hardware resource constraints, performance estimation and practical board integration.
 
-The broader research motivation concerned running different CNN configurations according to application needs. **The thesis itself implemented and evaluated static accelerators**; runtime switching, partial reconfiguration and a dynamic CNN scheduler were not implemented.
+The broader research motivation concerned adapting CNN configurations to application needs. The thesis explored static accelerator configurations; runtime switching, partial reconfiguration and a dynamic CNN scheduler were not implemented.
 
-## Approach and my contributions
+## Supplementary technical documentation and source code
 
-I first evaluated several practical deployment routes, including Vivado/Vitis HLS, Vitis AI and fpgaConvNet, encountering toolchain, compatibility and platform-support constraints.
+A retrospective technical supplement (December 2026) documents the individual framework modifications, additional FPGA target descriptions, experimental workflows, hardware/software integration and recovered results in greater detail.
 
-The core work used **fpgaConvNet**, an existing research framework developed at Imperial College London. My contributions were to:
+- [Supplementary technical documentation (PDF)](MSc-FPGA-CNN-Acceleration/StylianosMikeos_MSc-Thesis_Technical-Documentation.pdf)
+- [Technical repository — source code, notebooks, configuration files and experimental evidence](MSc-FPGA-CNN-Acceleration/)
+- [Integrated ONNX-to-FPGA experimental notebook](MSc-FPGA-CNN-Acceleration/04_Custom_Notebooks/8_All_In_One_ONNX.ipynb)
 
-1. **Integrate and adapt official tutorials:** Consolidate their model preparation, ONNX export, parsing, partitioning, design-space exploration, optimization and HLS generation stages into the research notebook `8_All_In_One_ONNX`.
-2. **Improve experimental repeatability:** Organize configuration and experiment outputs to make it easier to evaluate models and targets; retain logs and intermediate artifacts useful for diagnosis.
-3. **Extend FPGA target descriptions:** Add platform/device specifications for further boards to support target-based feasibility studies.
-4. **Broaden CNN coverage:** Investigate multiple ResNet, VGG-BN and MobileNetV2 variants, documenting successful mappings and parser/model compatibility limitations.
-5. **Evaluate hardware and software agreement:** Use an ONNX Runtime CPU reference to compare the mapped FPGA outputs in the ZedBoard implementation documented in the thesis.
+Sections 3 and 4 of the supplement describe the local fpgaConvNet modifications and fourteen additional FPGA platform descriptions. The corresponding files are available in sections 02 and 03 of the technical repository.
 
-**Attribution:** I did **not** develop fpgaConvNet from scratch. The notebook is built upon the original framework and tutorials, including the [fpgaConvNet tutorial repository](https://github.com/AlexMontgomerie/fpgaconvnet-tutorial). Some experiments required local codebase modifications in addition to the notebook.
+## Approach and contributions
+
+After investigating Vivado/Vitis HLS and Vitis AI, I adopted [fpgaConvNet](https://fpgaconvnet.com/) as the primary research framework. My contributions included:
+
+1. Consolidating and adapting the existing fpgaConvNet tutorials into an integrated Jupyter notebook for model preparation, ONNX export, parsing, partitioning, optimisation and HLS generation.
+2. Introducing local parser, graph preprocessing and dependency compatibility workarounds for experimental exploration of additional CNN architectures.
+3. Developing fourteen additional FPGA platform descriptions for analytical design space exploration.
+4. Investigating nineteen CNN configurations, including ResNet, VGG-BN, MobileNetV2, RepVGG and ShuffleNetV2, of which twelve reached analytical reporting.
+5. Adapting the Python host interface and embedded C++ application for custom accelerator experiments on ZedBoard.
+
+The underlying framework, optimisation algorithms and accelerator generation infrastructure are contributions of fpgaConvNet and its original authors. The technical repository includes source comparisons, upstream revisions and attribution for the [original tutorials](https://github.com/AlexMontgomerie/fpgaconvnet-tutorial).
 
 ## Evaluation and results
 
-### ZedBoard — Physical implementation and validation
+### ZedBoard — Physical implementation and execution
 
-The thesis documents Vivado integration, on-board execution, host–FPGA communication and comparison of FPGA outputs with the ONNX Runtime CPU reference. The best-performing reported configuration achieved approximately **224 μs compute-only latency**, corresponding to about **4,450 inferences/s at the accelerator level**.
+The project established a single-layer tutorial baseline with FPGA/software output comparison and investigated custom accelerator integration using Vivado, host–FPGA communication and ONNX Runtime reference evaluation.
 
-**These are not complete application end-to-end timing measurements**: host preprocessing, UART transfers and other I/O overheads are not included in those kernel-performance numbers.
+Retrospective inspection established that the recovered custom MobileNetV2 implementation corresponds to the first convolutional partition, rather than the complete classifier. The reported execution time of approximately 224 microseconds (about 4,452 accelerator executions/s) concerns this partial implementation, not full-network inference or end-to-end application performance. The recovered custom experiment exhibited an output discrepancy; correct execution of the complete classifier was not established. The supplementary report documents the interface mismatch and supporting evidence.
 
-### KCU105 — Tool-based design-space exploration
+### KCU105 — Analytical design space exploration
 
-The KCU105 was used as a **target configuration** for fpgaConvNet estimates across ResNet, VGG-BN and MobileNetV2 models. The analysis considered partitioning, LUT/FF/BRAM/DSP resource use, estimated latency and throughput. For example, **MobileNetV2 ×1.4 exceeded the modeled LUT budget (approximately 150% utilization)** in the reported configuration.
+The KCU105 target description was used to investigate estimated resource utilisation, partitioning, latency and throughput across CNN configurations. For example, MobileNetV2 ×1.4 exceeded the configured LUT budget (approximately 150% utilisation).
 
-These are **analytical estimates, not measured KCU105 hardware results**. Being below a modeled resource budget does not itself establish successful physical implementation or timing closure.
+These are historical analytical estimates, not measured KCU105 inference results or proof of physical implementation feasibility.
 
-## Notebook and reproducibility limitations
+## Reproducibility and scope
 
-The uploaded `8_All_In_One_ONNX.ipynb` is a retained **experimental notebook with saved outputs and logs**. In particular, its saved MobileNetV2 ×0.5 / ZedBoard run includes resource-constraint warnings, testbench mismatches and incomplete processing. It should not be interpreted as a single clean, fully successful execution of every stage.
+The technical repository preserves selected historical source files, configurations, notebooks and experimental outputs, including unsuccessful and partial experiments. It is not a standalone, fully validated software release. Reproduction requires the relevant upstream framework revisions, dependencies, datasets, model files and hardware tools described in the [environment setup guidance](MSc-FPGA-CNN-Acceleration/docs/Environment_Setup.md).
 
-The **thesis**, rather than this notebook snapshot alone, is the supporting reference for the reported ZedBoard physical validation and the KCU105 comparison. A fresh execution may additionally require matching fpgaConvNet versions, modified parser/platform files, Vivado tools, hardware-specific integration and locally available dependencies not all included here.
+The original thesis and presentation are retained as submitted. The December 2026 supplementary documentation clarifies the scope of the recovered implementation and the interpretation of the experimental results.
 
 ## Files
 
-- [MSc Thesis - Accelerating Deep Neural Networks with FPGAs.pdf](MSc%20Thesis%20-%20Accelerating%20Deep%20Neural%20Networks%20with%20FPGAs.pdf) — Full thesis, including methodology, board integration, measured ZedBoard results and estimated KCU105 comparisons.
-- [MSc Thesis Presentation - Accelerating Deep Neural Networks with FPGAs.pptx](MSc%20Thesis%20Presentation%20-%20Accelerating%20Deep%20Neural%20Networks%20with%20FPGAs.pptx) — MSc thesis presentation.
-- [MSc Thesis Code - 8_All_In_One_ONNX.ipynb](MSc%20Thesis%20Code%20-%208_All_In_One_ONNX.ipynb) — Integrated, tutorial-derived ONNX-to-fpgaConvNet notebook with saved execution logs.
+- [Original MSc thesis (PDF)](MSc%20Thesis%20-%20Accelerating%20Deep%20Neural%20Networks%20with%20FPGAs.pdf)
+- [Original MSc thesis presentation (PowerPoint)](MSc%20Thesis%20Presentation%20-%20Accelerating%20Deep%20Neural%20Networks%20with%20FPGAs.pptx)
+- [Supplementary technical repository](MSc-FPGA-CNN-Acceleration/) — report, source modifications, FPGA target descriptions, notebooks, hardware implementation evidence and experimental results.
 
 ## Main lesson
 
-The thesis developed my experience with machine-learning inference, FPGA implementation and performance/resource evaluation. It also highlighted a recurring systems issue: **a fast accelerator kernel does not automatically imply a fast application when data movement, host processing and hardware interfaces are included**.
-
+The project developed my experience in hardware-aware machine learning, FPGA accelerator integration and performance/resource evaluation. It also highlighted the importance of distinguishing analytical estimates, successful hardware generation, physical execution, numerical correctness and complete application performance.
